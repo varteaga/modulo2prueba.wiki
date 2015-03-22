@@ -20,9 +20,4 @@ Implementación de una arquitectura de contenido distribuida que comunique media
     * Manual de instalación del Framework utilizado (Si es que se ocupó uno).
     * Donde colocar los archivos de la aplicación.
 ### * Funcionamiento de la aplicación.
-### * Referencias.
-    * http://php.net/manual/es/function.json-decode.php
-    * http://php.net/manual/es/function.shell-exec.php
-    * http://php.net/manual/es/install.unix.debian.php
-    * http://book.cakephp.org/2.0/es/installation.html
-    * http://book.cakephp.org/2.0/es/getting-started.html
+### * [Referencias](https://github.com/varteaga/modulo2prueba/wiki/Referencias)
